@@ -1,0 +1,25 @@
+--- USERS REPORT ---
+User ID: 1 | Role: patient | Email: borgesherickhlm@gmail.com
+   [X] Present in tbPatient (ID: 1)
+   [ ] Not in tbDoctor
+--------------------------------------------------
+User ID: 2 | Role: patient | Email: test_patient@example.com
+   [X] Present in tbPatient (ID: 2)
+   [ ] Not in tbDoctor
+--------------------------------------------------
+User ID: 3 | Role: doctor | Email: dr_test@example.com
+   [ ] Not in tbPatient
+   [X] Present in tbDoctor (ID: 1)
+--------------------------------------------------
+User ID: 4 | Role: administrator | Email: admin@example.com
+   [ ] Not in tbPatient
+   [ ] Not in tbDoctor
+--------------------------------------------------
+User ID: 5 | Role: patient | Email: Boger@gmail.com
+   [X] Present in tbPatient (ID: 3)
+   [ ] Not in tbDoctor
+--------------------------------------------------
+User ID: 6 | Role: doctor | Email: guilherme@gmail.com
+   [ ] Not in tbPatient
+   [X] Present in tbDoctor (ID: 2)
+--------------------------------------------------
